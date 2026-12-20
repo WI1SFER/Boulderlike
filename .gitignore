@@ -1,0 +1,29 @@
+# Сборка (CMake + Ninja)
+build/
+build-*/
+cmake-build-*/
+
+# Готовые бинарники и артефакты компиляции: собираются из исходников
+dist/
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.wasm
+*.js
+
+# Артефакты отладочных запусков (boulder_null --sim пишет frame.raw)
+frame.raw
+crc
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE / ОС
+.vs/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Line endings: Git for Windows checks out text with CRLF by default.
+# Shell scripts must keep LF even then, or bash fails on "set -o pipefail".
+*.sh text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
